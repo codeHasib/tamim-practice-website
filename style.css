@@ -1,0 +1,36 @@
+h1 {
+  color: red;
+  background-color: blue;
+  font-size: 50px;
+}
+
+h4 {
+    color: green;
+    background-color: brown;
+}
+
+button {
+    padding: 20px;
+    border: none;
+    border-radius: 30px;
+    background-color: aqua;
+    font-weight: bolder;
+    cursor: pointer;
+    transition: 0.3s ease;
+    display: block;
+}
+
+button:hover {
+    box-shadow: 2px 2px 10px black;
+}
+
+
+p {
+    font-size: 45px;
+    font-weight: bolder;
+    display: inline;
+}
+
+img {
+    width: 120px;
+}
